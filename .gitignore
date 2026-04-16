@@ -1,0 +1,28 @@
+# Data — never commit raw or processed EEG
+data/raw/
+data/processed/
+checkpoints/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db

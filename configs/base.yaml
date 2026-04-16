@@ -1,0 +1,30 @@
+# Base config — shared defaults across all experiments.
+# Override per-dataset or per-model in dedicated config files.
+
+pipeline:
+  window_size_sec: null        # set per FM
+  window_stride_sec: null      # set per FM
+  bandpass_low_hz: 0.5
+  bandpass_high_hz: 40.0
+  ica_n_components: null       # null = auto
+  reject_by_annotation: true
+
+montage:
+  target_montage: "standard_1020"
+  n_channels: null             # null = use all available
+
+embedding:
+  batch_size: 32
+  device: "cpu"                # override to "cuda" as needed
+
+training:
+  lr: 1.0e-3
+  epochs: 50
+  batch_size: 64
+  seed: 42
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  checkpoints: "checkpoints"
+  results: "results"
